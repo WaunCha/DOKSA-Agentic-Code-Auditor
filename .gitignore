@@ -1,0 +1,6 @@
+out/*
+!out/.gitkeep
+.venv/
+__pycache__/
+*.bin
+workspace/
