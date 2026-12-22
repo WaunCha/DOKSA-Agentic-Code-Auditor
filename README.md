@@ -101,8 +101,3 @@ pytest -q
 
 Precision: of what was reported, how much was real. Recall: of the real bugs, how many were found. Joern alone catches every bug but half of its reports are false alarms. The agent's job is to raise precision without losing recall.
 
-## Status
-
-- [x] Stage 1: code property graph and flow extraction
-- [ ] Stage 2: LangGraph agent that triages each flow
-- [ ] Stage 3: evaluation on real apps (OWASP Juice Shop) and more prompt injection tests
