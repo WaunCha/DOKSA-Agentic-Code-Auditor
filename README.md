@@ -101,3 +101,9 @@ pytest -q
 
 Precision: of what was reported, how much was real. Recall: of the real bugs, how many were found. Joern alone catches every bug but half of its reports are false alarms. The agent's job is to raise precision without losing recall.
 
+## Known limitations
+
+- **Joern alone over-reports.** The flows into the 3 safe routes still appear, because Joern proves that user data reaches the call but does not understand protections like a parameterized query, an argument list with no shell, or `os.path.basename`. That is the gap the agent fills.
+- **Narrow coverage so far.** Sources are Flask request objects and sinks are a fixed list of SQL, shell and file calls. Other frameworks and sink types need to be added.
+- **Small test set.** Results come from a 6-route sample app. Real applications are the next test.
+- **The agent can be wrong.** A small local model can misjudge a flow or be misled by the code it reads. Every verdict cites line numbers so a human can check it, and scoring catches any drop in accuracy.
