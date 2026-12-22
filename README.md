@@ -96,7 +96,7 @@ pytest -q
 
 | Setup | Reported as bugs | Real bugs found | False alarms | Precision | Recall |
 |---|---|---|---|---|---|
-| Joern alone | 6 | 3 of 3 | 3 | 0.50 | 1.00 |
+| Joern alone | 5 | 3 of 3 | 2 | 0.60 | 1.00 |
 | Joern + agent | not measured yet | | | | |
 
 Precision: of what was reported, how much was real. Recall: of the real bugs, how many were found. Joern alone catches every bug but half of its reports are false alarms. The agent's job is to raise precision without losing recall.

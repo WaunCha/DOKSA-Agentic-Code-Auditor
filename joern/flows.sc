@@ -9,9 +9,9 @@
   def sources = cpg.call.code(".*request\\.(args|form|values|json|cookies|headers|files).*")
 
     // Sinks:
-  def sinks = cpg.call
-    .name("execute|executemany|system|popen|run|call|check_output|Popen|send_file|open|eval|exec")
-    .argument
+  def sinks =
+  cpg.call.name("execute|executemany").argument(1) ++
+  cpg.call.name("system|popen|run|call|check_output|Popen|send_file|open|eval|exec").argument
 
   val flows = sinks.reachableByFlows(sources).l
 
