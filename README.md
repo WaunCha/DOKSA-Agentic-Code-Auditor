@@ -1,6 +1,6 @@
-# Agentic Code Auditor
+# DOKSA 독사: Agentic SAST
 
-A code security auditor that works like a human reviewer: it finds every path from user input to a dangerous function, then an AI agent investigates each path and decides whether it is a real vulnerability or a false alarm.
+Traces user input to dangerous sinks with Joern, then lets an AI agent decide what's actually exploitable, investigates each path and decides whether it is a real vulnerability or a false alarm.
 
 ## Why
 
